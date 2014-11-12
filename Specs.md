@@ -1,6 +1,6 @@
 ## Abstract
 
-Meow letters is a simple educational game for children to help them learn the alphabet. The default alphabet is English, but it should scale to any other alphabet. The goal of the game is to connect letters from a grid to form strings of consecutive letters.
+Meow letters is a simple educational game for children to help them learn the alphabet. The default alphabet is English, but it should scale to any other alphabet. The goal of the game is to connect letters from a grid to form strings of consecutive letters and to keep as long as possible.
 
 ## Screens
 
@@ -20,6 +20,7 @@ Game screen is the most important and should obtain the priority focus during de
 * `Grid` - 5x5 cells, hence 25 cells in total.
 * `Letter` - any letter from the alphabet: "A", "V", etc.
 * `Chain` - a consecutive chain of letters (according to the rules of the alphabet): "AB", "HIJ", "LMNOPQ", etc.
+* `Complete Chain` - a chain that can have no additional letter from the grid appended. Suppose the grid contains "A", "B", "C". Complete chains can be "ABC" and "BC". "AB" is not a complete chain.
 
 ### Actions
 
@@ -29,7 +30,7 @@ Game screen is the most important and should obtain the priority focus during de
 * `Tap anywhere besides letters` - does nothing, keeps the state and the chain.
 * `Tap Back button` - pauses the game and enters the Menu Screen.
 
-If the first selected letter can form no chains, then it disappears and adds time penalty. If the first selected letter can form chains, then it stays selected and waits for next user tap. If second or later selected letter marks the end of the chain, the whole chain disappears and user scores some points. 
+If the first selected letter can form chains, then it stays selected and waits for next user tap. If second or later selected letter marks the end of the chain, the whole chain disappears and user scores some points. If the second or later selected letter is erroneous, then all the letters stay on the grid, user receives penalty, scores 0 points and new letters are added to the board. If the first selected letter can't form any chains with the existing letters, it doesn't disappear, it stays selected and waits for the next input (this allows user to have reverse it's mistake, even if he accidentally chosen the wrong start). 
 
 ### Time bar
 
@@ -39,6 +40,35 @@ If by the end of the counter, user forms no chain, then new letters appear and u
 
 If by the end of the counter, user forms a chain, then the chain disappears, new letters appear and user scores 5 points for each letter. 
 
+If user forms a complete chain before timer expires, then the chain disappears, counter restarts, new letters appear and user scores 5 points for each letter. 
+
 ### Start of game
 
-When the game starts, the user sees the grid filled with 3 "random" letters in random positions. The "random" letters actually contain a chain of 2 letters. At first the time bar is full, but starts to decrement each second.
+When the game starts, the user sees the grid filled with 3 "random" letters in random positions. The "random" letters actually contain a chain of 2 letters. At first the time bar is full, but starts to decrement immediately.
+
+### Deselecting
+
+Suppose user selected a a chain of `n` letters. A tap on any of the letters from the chain will deselect the tail including the tapped letter. A tap on the first letter, will deselect the whole chain. For example:
+
+```
+Selected: 'ABCD'
+Tap 'D' -> remaining selected 'ABC'
+Tap 'B' -> remaining selected 'A'
+Tap 'A' -> remaining selected ''
+```
+
+### Letter choice
+
+Letters can repeat themselves on the grid. The position of letters is chosen randomly from the free cells available. The choice of letters is partially random, partially precomputed. The precomputation is dependent on the level. The general formula is: precomputed_letters = level + 1. This is the minimum mandatory chain to provide. Additionally on a random chance the number of possible chains should be bigger. 
+
+### Penalties
+
+The penalty can be obtained if user forms an invalid chains, i.e. taps on two non-consecutive letters (S -> A, B -> A). In this case the timer is decremented by 1 second and all the letters are deselected.
+
+### Levels and scores
+
+Starting score - 0. Starting level - 1. User will be advanced to the next level, when the score is `100 * level`. 
+
+### Gaming functions and metrics
+
+[To be described]
