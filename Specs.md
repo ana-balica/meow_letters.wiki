@@ -69,6 +69,15 @@ The penalty can be obtained if user forms an invalid chains, i.e. taps on two no
 
 Starting score - 0. Starting level - 1. User will be advanced to the next level, when the score is `100 * level`. For connecting `n` number of letters, `score += 5*(n-1)`.
 
+### Winning and losing
+
+Winners are users with the highest score. Higher the score, the better. 
+
+It is the end of the game when the board is totally full and the user didn't manage create a chain util the timer expires. In case there are less available cells than the number of letter to appear on the board, the user loses.
+
 ### Gaming functions and metrics
 
+Rate at which the number of new letters appear at level.
+
+Chain length and number of chains 
 [To be described]
