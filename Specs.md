@@ -38,9 +38,9 @@ Time bar has fixed duration - 7 seconds (adjustable). During that duration user 
 
 If by the end of the counter, user forms no chain, then new letters appear and user scores 0 points. 
 
-If by the end of the counter, user forms a chain, then the chain disappears, new letters appear and user scores 5 points for each letter. 
+If by the end of the counter, user forms a chain, then the chain disappears, new letters appear and user scores points.
 
-If user forms a complete chain before timer expires, then the chain disappears, counter restarts, new letters appear and user scores 5 points for each letter. 
+If user forms a complete chain before timer expires, then the chain disappears, counter restarts, new letters appear and user scores points for each letter. 
 
 ### Start of game
 
@@ -67,7 +67,7 @@ The penalty can be obtained if user forms an invalid chains, i.e. taps on two no
 
 ### Levels and scores
 
-Starting score - 0. Starting level - 1. User will be advanced to the next level, when the score is `100 * level`. 
+Starting score - 0. Starting level - 1. User will be advanced to the next level, when the score is `100 * level`. For connecting `n` number of letters, `score += 5*(n-1)`.
 
 ### Gaming functions and metrics
 
