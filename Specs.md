@@ -79,5 +79,6 @@ It is the end of the game when the board is totally full and the user didn't man
 
 Rate at which the number of new letters appear at level.
 
-Chain length and number of chains 
+Chain length and number of predefined chains for each level.
+
 [To be described]
