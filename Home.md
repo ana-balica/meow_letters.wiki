@@ -2,7 +2,7 @@ Welcome to the Meow Letters wiki!
 
 ## About the game
 
-* Specs
+* [[Specs]]
 * Mockups
 * Timeline
 
