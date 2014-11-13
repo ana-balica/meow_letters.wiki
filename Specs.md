@@ -82,3 +82,24 @@ Rate at which the number of new letters appear at level.
 Chain length and number of predefined chains for each level.
 
 [To be described]
+
+## Menu screen
+
+This is the entry point to all other screens. Therefore it contains buttons to:
+
+* start the game
+* continue the game (if a previous game exists)
+* see personal highscores
+* change settings
+
+## Settings screen
+
+Contains the following:
+
+* your nickname
+* sounds on/of
+* choice of alphabet
+
+## Highscores screen
+
+Contains top 10 personal scores and a button to clear all history.
