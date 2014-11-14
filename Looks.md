@@ -1,4 +1,4 @@
-## Very abstract mockups
+## Generic mockups
 
 Menu screen: https://wireframe.cc/ORon06 
 
