@@ -3,8 +3,8 @@ Welcome to the Meow Letters wiki!
 ## About the game
 
 * [[Specs]]
-* [[Mockups]]
-* Timeline
+* [[Looks]]
+* [[Timeline]]
 
 ## Weekly progress
 
