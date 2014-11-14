@@ -8,7 +8,7 @@ Welcome to the Meow Letters wiki!
 
 ## Weekly progress
 
-* Week 1
+* [[Week 1]]
 * Week 2
 * Week 3
 * Week 4
