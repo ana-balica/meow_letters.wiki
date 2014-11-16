@@ -9,3 +9,4 @@
 1. Ran through the [Intellij IDEA Hello World tutorial](http://wiki.jetbrains.net/intellij/Creating_and_running_your_first_Java_application), which shows the basics of using the IDE.
 1. Finished the [Java Basics tutorial](http://www.tutorialspoint.com/java/)
 1. Created an Android project in Android Studio and ran the test app on a physical device
+1. Created the timeline and split up the work into weeks
