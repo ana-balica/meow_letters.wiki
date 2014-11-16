@@ -26,6 +26,7 @@
 1. Work on Letter Chain representation and behavior
 1. Keep the score and the level
 1. Work on timer and interactions with all other elements
+1. Code the penalties
 
 ### Week 6 (5 Jan - 11 Jan)
 
