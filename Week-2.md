@@ -6,5 +6,9 @@
 1. Informed myself on unit testing in Android, creating and running tests in Intellij IDEA using JUnit framework.
 1. Create `Alphabet` class to store alphabet constants and point to the currently enabled alphabet. Create unittests for `Alphabet` class.
 1. Created the skeleton of `Letter`, `LetterChain` and `LetterGrid` classes. 
-1. Code `Letter` class `next()` and `previous()` methods + unittests.
+1. Code `Letter` class `next()` and `previous()` methods + unittests. 
 1. Code `LetterChain` class `isValid()` method + unittest.
+1. Code adding and removing letters from `LetterChain` + unittests.
+
+
+_Currently the classes are tightly coupled and aren't using any abstractions. The highly modular architecture might not be even necessary. Nevertheless possible future refactoring is kept in mind._
