@@ -5,3 +5,10 @@
 1. Method for adding a letter chain to the LetterGrid and placing it in available random positions.
 1. Create valid, random and mixed letter chains.
 1. Use the LetterGrid to reflect on the UI grid.
+
+
+## Screenshots
+
+![Main Menu](http://s30.postimg.org/tmfnb4ybl/Screenshot_2014_12_04_10_27_31.png)
+![Game](http://s7.postimg.org/xddeqnvij/Screenshot_2014_12_04_10_27_36.png)
+![Game](http://s24.postimg.org/gbas8uhqt/Screenshot_2014_12_04_10_27_42.png)
