@@ -11,3 +11,4 @@
 1. Refactor `GameActivity` - keep all the ids of the buttons in a same-size matrix as the grid. Access the buttons from this matrix instead of finding the id from the id string.
 1. Update the score and the level in the UI.
 1. Fix the bug within `LetterGrid.contains()`.
+1. Code the timer penalty in case of mistake.
