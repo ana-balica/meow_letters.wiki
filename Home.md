@@ -14,7 +14,7 @@ Welcome to the Meow Letters wiki!
 * [[Week 3]]
 * [[Week 4]]
 * [[Week 5]]
-* Holiday season
+* [[Holiday season]]
 * Week 6
 * Week 7
 * Week 8
