@@ -7,6 +7,7 @@
 5. Add to `MainActivity` Resume button to resume the game.
 6. Design and export new launcher icon for all resolution groups.
 7. Design several version of Meow Letters UI. The end results are presented here.
+8. Implemented the `MainActivity` screen in XML for different resolutions and screen sizes (the font is not rendered in preview).
 
 ### Launcher icon
 ![Launcher icon](http://i.imgur.com/L5Yo50N.png)
@@ -28,3 +29,6 @@
 
 ### Credits
 <img src="http://i.imgur.com/RIPuTvS.png" alt="Credits" width="400px"/>
+
+### Menu screen
+![Menu screen](http://i.imgur.com/q7GFnWz.png)
