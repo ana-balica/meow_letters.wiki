@@ -21,6 +21,9 @@
 ### Game
 <img src="http://i.imgur.com/bB4bUWF.png" alt="Game" width="400px"/>
 
+### Game over
+<img src="http://i.imgur.com/iHv6Ec6.png" alt="Game Over" width="400px"/>
+
 ### Highscores
 <img src="http://i.imgur.com/LxMayzY.png" alt="Highscores" width="400px"/>
 
