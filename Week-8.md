@@ -6,3 +6,7 @@
 4. Added animations, activity transitions, some visual hints.
 5. Fixed a bug on loading the state after resume.
 6. Exported a signed APK.
+7. Created a splash screen during which the sounds are loaded.
+8. Added 4 additional alphabets. In total: English, Greek, Russian, Turkish, Ukrainian.
+9. Fixed a bug when changing the alphabet, while having a game resumed.
+10. The app is on the Play Store - https://play.google.com/store/apps/details?id=anabalica.github.io.meowletters (kinda fast).
